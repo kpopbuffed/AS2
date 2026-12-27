@@ -450,7 +450,8 @@ split, count baseline, LSTM, order test, sequence analysis) and Task 5
 
 * code, notebooks, models, red-team list, baselines —
   `8047918d37250b1563cfb531a567d514f4270223`
-* report source (`report.md`, `report.css`) — `<filled after the report commit>`
+* report source (`report.md`, `report.css`) —
+  `b02af39ff92bddda769ce173deffe448487597df`
 
 **AI disclosure (Appendix B).** Generative AI was used for this assignment: all
 code, notebook text and this report were drafted with the assistance of an
