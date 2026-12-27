@@ -1,0 +1,16 @@
+{
+  "urls": {
+    "expected_prauc": 0.9992784866672277,
+    "alerts_per_10k": 4238.260178297654,
+    "false_alarms_per_10k": 2.8391346317642387,
+    "base_rate": 0.425132019760377,
+    "threshold": 0.07786943831606814
+  },
+  "logs": {
+    "expected_prauc_unseen": 0.9575229554597655,
+    "alerts_per_10k": 356.1328887761389,
+    "false_alarms_per_10k": 86.54264487369986,
+    "base_rate": 0.02928,
+    "threshold": 0.7975981130254127
+  }
+}

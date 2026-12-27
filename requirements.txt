@@ -1,0 +1,21 @@
+# Assignment 2 (DLC) — runtime + notebook environment
+# Python 3.12 (3.10+ works). Install with:
+#   pip install -r requirements.txt
+# torch CPU build:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+joblib==1.6.0
+
+# notebooks
+nbformat==5.11.1
+nbconvert==7.18.0
+ipykernel==7.4.0
+jupyter==1.1.1
+
+# only needed to rebuild the PDF report from report.md (plus system pandoc)
+weasyprint==70.0

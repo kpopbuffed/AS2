@@ -1,0 +1,10 @@
+We recommend deploying both detectors: the character-level CNN inside the
+mail gateway (score before delivery) and the LogLSTM as a nightly batch job over HDFS
+block traces. On the held-out, domain-disjoint test split the CNN reaches a PR-AUC of
+0.999 and raises about 4238 alerts per 10,000 URLs at the 43%
+phishing base rate of our test data, of which roughly 3 are false alarms. The LogLSTM
+reaches 0.958 PR-AUC on never-seen sequences and about 356 alerts per
+10,000 blocks. The red team shows the CNN is a surface-pattern matcher: 5/5 unusual
+but legitimate URLs were flagged, while all 5/5 evasions were still caught —
+they failed only because they kept phishing words. Next step: canonicalise URLs before
+scoring, add those legitimate hard negatives to training, and re-run the red-team list.

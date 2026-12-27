@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.account-secure-center.com/user/signin?ref=mail,phishing,shortcut: https + www + trailing-slash formatting (Task 1 shortcut),0.9988,1,False
+https://www.paypal.login-secure-update.com/signin,phishing,brand name in a subdomain,0.9976,1,False
+https://www.pаypal-billing.com/confirm,phishing,look-alike characters (Cyrillic 'а' in paypal),0.9961,1,False
+https://www.docs-library.example/guides/2026/01/account-recovery/password-reset/step2-confirm/session-check,phishing,long path that mimics a documentation site,1.0,1,False
+https://www.google.com.account-verify.net/login.php,phishing,brand in subdomain + https/www shortcut,0.9937,1,False
+https://10.0.0.15/monitoring/grafana/d/abc123/system-metrics,legit,IP-address host of an internal tool,1.0,1,True
+https://www.example.org/auth/callback?code=a1b2c3d4e5f6&state=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIn0,legit,long opaque token in the query string,0.9986,1,True
+https://www.münchen.example/straße/wohnungen/mieten,legit,non-ASCII (IDN / umlaut) characters,0.9983,1,True
+http://localhost:8080/actuator/health,legit,http scheme with a port (developer tool),1.0,1,True
+https://docs.example.org/api/v2/reference/configuration/advanced-settings/timeout-retries-connection-pool,legit,long hyphenated documentation path,1.0,1,True
