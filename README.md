@@ -63,11 +63,12 @@ Notebook sources live in `nb_src/` (jupytext-style percent format);
 
 ## Report
 
-`DLC_A2_NightShift_report.pdf` is built from `report.md`:
+`DLC_A2_CS2404_report.pdf` is built from `report.md`:
 
 ```bash
-pandoc report.md -o report.html --standalone --metadata title="Assignment 2"
-weasyprint report.html DLC_A2_NightShift_report.pdf
+pandoc report.md -o report.html --standalone --css=report.css \
+    --metadata title="DLC Assignment 2 - Operation Night Shift"
+weasyprint report.html DLC_A2_CS2404_report.pdf
 ```
 
 ## Rules honoured in this repository
